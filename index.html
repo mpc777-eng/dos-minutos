@@ -642,220 +642,80 @@
     /* ========== SCENARIOS ========== */
     const SCENARIOS = [
       {
-        "id": "postoffice",
-        "emoji": "📮",
-        "title": "At the post office",
-        "description": "Send a package and buy stamps.",
+        "id": "bakery",
+        "emoji": "🥖",
+        "title": "At the bakery",
+        "description": "Buy bread and pastries.",
         "phrases": [
-          "Quiero enviar…",
-          "¿Cuánto cuesta?",
-          "Un sello, por favor"
+          "Quiero un pan…",
+          "¿Cuánto es?",
+          "Para llevar"
         ],
         "turns": [
           {
             "partner": {
-              "es": "Buenos días. ¿Qué desea?",
-              "en": "Good morning. What would you like?"
+              "es": "Hola. ¿Qué le pongo?",
+              "en": "Hi. What can I get you?"
             },
             "choices": [
               {
-                "es": "Quiero enviar este paquete.",
-                "en": "I want to send this package."
+                "es": "Quiero un pan, por favor.",
+                "en": "I want a loaf of bread, please."
               },
               {
-                "es": "Necesito sellos.",
-                "en": "I need stamps."
+                "es": "Dos croissants, por favor.",
+                "en": "Two croissants, please."
               },
               {
-                "es": "Quiero enviar una carta.",
-                "en": "I want to send a letter."
+                "es": "¿Qué recomienda?",
+                "en": "What do you recommend?"
               }
             ]
           },
           {
             "partner": {
-              "es": "¿A qué país va?",
-              "en": "Which country is it going to?"
+              "es": "¿Algo dulce también?",
+              "en": "Something sweet too?"
             },
             "choices": [
               {
-                "es": "A México.",
-                "en": "To Mexico."
+                "es": "Sí, una galleta.",
+                "en": "Yes, a cookie."
               },
               {
-                "es": "A España.",
-                "en": "To Spain."
+                "es": "No, gracias.",
+                "en": "No, thank you."
               },
               {
-                "es": "Es en la ciudad.",
-                "en": "It is in the city."
+                "es": "Sí, un pastel pequeño.",
+                "en": "Yes, a small cake."
               }
             ]
           },
           {
             "partner": {
-              "es": "Muy bien. ¿Qué hay dentro?",
-              "en": "Okay. What is inside?"
+              "es": "¿Es para comer aquí o para llevar?",
+              "en": "Is it to eat here or to go?"
             },
             "choices": [
               {
-                "es": "Son libros.",
-                "en": "They are books."
+                "es": "Para llevar.",
+                "en": "To go."
               },
               {
-                "es": "Es un regalo.",
-                "en": "It is a gift."
+                "es": "Para comer aquí.",
+                "en": "To eat here."
               },
               {
-                "es": "Es ropa.",
-                "en": "It is clothes."
+                "es": "Para llevar, por favor.",
+                "en": "To go, please."
               }
             ]
           },
           {
             "partner": {
-              "es": "Son doce dólares.",
-              "en": "It is twelve dollars."
-            },
-            "choices": [
-              {
-                "es": "Aquí tiene.",
-                "en": "Here you go."
-              },
-              {
-                "es": "¿Puedo pagar con tarjeta?",
-                "en": "Can I pay by card?"
-              },
-              {
-                "es": "Es un poco caro.",
-                "en": "It is a little expensive."
-              }
-            ]
-          },
-          {
-            "partner": {
-              "es": "Llega en una semana. ¿Algo más?",
-              "en": "It arrives in a week. Anything else?"
-            },
-            "choices": [
-              {
-                "es": "No, nada más.",
-                "en": "No, nothing else."
-              },
-              {
-                "es": "Sí, dos sellos.",
-                "en": "Yes, two stamps."
-              },
-              {
-                "es": "¿Hay seguimiento?",
-                "en": "Is there tracking?"
-              }
-            ]
-          },
-          {
-            "partner": {
-              "es": "Perfecto. ¡Que tenga un buen día!",
-              "en": "Perfect. Have a nice day!"
-            },
-            "choices": null
-          }
-        ]
-      },
-      {
-        "id": "icecream",
-        "emoji": "🍦",
-        "title": "At the ice cream shop",
-        "description": "Choose a flavor and a size.",
-        "phrases": [
-          "Quiero un helado de…",
-          "¿Qué sabores hay?",
-          "Pequeño o grande"
-        ],
-        "turns": [
-          {
-            "partner": {
-              "es": "¡Hola! ¿Qué quieres?",
-              "en": "Hi! What do you want?"
-            },
-            "choices": [
-              {
-                "es": "Quiero un helado.",
-                "en": "I want an ice cream."
-              },
-              {
-                "es": "¿Qué sabores hay?",
-                "en": "What flavors are there?"
-              },
-              {
-                "es": "Quiero un helado de chocolate.",
-                "en": "I want a chocolate ice cream."
-              }
-            ]
-          },
-          {
-            "partner": {
-              "es": "Hay chocolate, fresa y vainilla.",
-              "en": "We have chocolate, strawberry and vanilla."
-            },
-            "choices": [
-              {
-                "es": "Fresa, por favor.",
-                "en": "Strawberry, please."
-              },
-              {
-                "es": "Vainilla, por favor.",
-                "en": "Vanilla, please."
-              },
-              {
-                "es": "Chocolate, por favor.",
-                "en": "Chocolate, please."
-              }
-            ]
-          },
-          {
-            "partner": {
-              "es": "¿Pequeño, mediano o grande?",
-              "en": "Small, medium or large?"
-            },
-            "choices": [
-              {
-                "es": "Mediano.",
-                "en": "Medium."
-              },
-              {
-                "es": "Pequeño.",
-                "en": "Small."
-              },
-              {
-                "es": "Grande.",
-                "en": "Large."
-              }
-            ]
-          },
-          {
-            "partner": {
-              "es": "¿En vaso o en cono?",
-              "en": "In a cup or in a cone?"
-            },
-            "choices": [
-              {
-                "es": "En cono, por favor.",
-                "en": "In a cone, please."
-              },
-              {
-                "es": "En vaso.",
-                "en": "In a cup."
-              },
-              {
-                "es": "No sé. ¿Cuál es mejor?",
-                "en": "I don't know. Which is better?"
-              }
-            ]
-          },
-          {
-            "partner": {
-              "es": "Son cuatro dólares.",
-              "en": "It is four dollars."
+              "es": "Son cinco euros.",
+              "en": "It is five euros."
             },
             "choices": [
               {
@@ -864,392 +724,412 @@
               },
               {
                 "es": "¿Aceptan tarjeta?",
-                "en": "Do you accept cards?"
+                "en": "Do you take cards?"
               },
+              {
+                "es": "Muy bien, gracias.",
+                "en": "Very good, thanks."
+              }
+            ]
+          },
+          {
+            "partner": {
+              "es": "¿Quiere una bolsa?",
+              "en": "Do you want a bag?"
+            },
+            "choices": [
+              {
+                "es": "Sí, por favor.",
+                "en": "Yes, please."
+              },
+              {
+                "es": "No, gracias.",
+                "en": "No, thanks."
+              },
+              {
+                "es": "Sí, una bolsa pequeña.",
+                "en": "Yes, a small bag."
+              }
+            ]
+          },
+          {
+            "partner": {
+              "es": "¡Gracias! Hasta pronto.",
+              "en": "Thanks! See you soon."
+            },
+            "choices": null
+          }
+        ]
+      },
+      {
+        "id": "taxi",
+        "emoji": "🚕",
+        "title": "Taking a taxi",
+        "description": "Give an address and pay the fare.",
+        "phrases": [
+          "Voy a…",
+          "¿Cuánto tarda?",
+          "Pare aquí, por favor"
+        ],
+        "turns": [
+          {
+            "partner": {
+              "es": "Buenas tardes. ¿Adónde va?",
+              "en": "Good afternoon. Where are you going?"
+            },
+            "choices": [
+              {
+                "es": "Voy al aeropuerto.",
+                "en": "I'm going to the airport."
+              },
+              {
+                "es": "Voy a este hotel.",
+                "en": "I'm going to this hotel."
+              },
+              {
+                "es": "Voy a la estación.",
+                "en": "I'm going to the station."
+              }
+            ]
+          },
+          {
+            "partner": {
+              "es": "Muy bien. ¿Tiene equipaje?",
+              "en": "Okay. Do you have luggage?"
+            },
+            "choices": [
+              {
+                "es": "Sí, una maleta.",
+                "en": "Yes, one suitcase."
+              },
+              {
+                "es": "No, solo una mochila.",
+                "en": "No, just a backpack."
+              },
+              {
+                "es": "Sí, dos maletas.",
+                "en": "Yes, two suitcases."
+              }
+            ]
+          },
+          {
+            "partner": {
+              "es": "Hay un poco de tráfico.",
+              "en": "There is a bit of traffic."
+            },
+            "choices": [
+              {
+                "es": "¿Cuánto tarda?",
+                "en": "How long does it take?"
+              },
+              {
+                "es": "No hay problema.",
+                "en": "No problem."
+              },
+              {
+                "es": "Tengo prisa.",
+                "en": "I'm in a hurry."
+              }
+            ]
+          },
+          {
+            "partner": {
+              "es": "Tarda unos veinte minutos.",
+              "en": "It takes about twenty minutes."
+            },
+            "choices": [
+              {
+                "es": "Perfecto, gracias.",
+                "en": "Perfect, thanks."
+              },
+              {
+                "es": "Está bien.",
+                "en": "That's fine."
+              },
+              {
+                "es": "¿Es muy caro?",
+                "en": "Is it very expensive?"
+              }
+            ]
+          },
+          {
+            "partner": {
+              "es": "Ya llegamos. Son veinte dólares.",
+              "en": "We're here. It is twenty dollars."
+            },
+            "choices": [
+              {
+                "es": "Aquí tiene.",
+                "en": "Here you go."
+              },
+              {
+                "es": "Pare aquí, por favor.",
+                "en": "Stop here, please."
+              },
+              {
+                "es": "Quédese con el cambio.",
+                "en": "Keep the change."
+              }
+            ]
+          },
+          {
+            "partner": {
+              "es": "Gracias. ¡Buen viaje!",
+              "en": "Thanks. Have a good trip!"
+            },
+            "choices": null
+          }
+        ]
+      },
+      {
+        "id": "library",
+        "emoji": "📚",
+        "title": "At the library",
+        "description": "Borrow a book and ask the rules.",
+        "phrases": [
+          "Busco un libro",
+          "¿Hasta cuándo?",
+          "Mi tarjeta"
+        ],
+        "turns": [
+          {
+            "partner": {
+              "es": "Hola. ¿En qué puedo ayudarle?",
+              "en": "Hello. How can I help you?"
+            },
+            "choices": [
+              {
+                "es": "Busco un libro.",
+                "en": "I'm looking for a book."
+              },
+              {
+                "es": "Quiero sacar un libro.",
+                "en": "I want to borrow a book."
+              },
+              {
+                "es": "¿Tienen libros para niños?",
+                "en": "Do you have children's books?"
+              }
+            ]
+          },
+          {
+            "partner": {
+              "es": "¿Qué tipo de libro?",
+              "en": "What kind of book?"
+            },
+            "choices": [
+              {
+                "es": "Una novela.",
+                "en": "A novel."
+              },
+              {
+                "es": "Un libro de cocina.",
+                "en": "A cookbook."
+              },
+              {
+                "es": "Un libro de animales.",
+                "en": "A book about animals."
+              }
+            ]
+          },
+          {
+            "partner": {
+              "es": "Está en el segundo piso.",
+              "en": "It is on the second floor."
+            },
+            "choices": [
+              {
+                "es": "¿Dónde está la escalera?",
+                "en": "Where are the stairs?"
+              },
+              {
+                "es": "Muchas gracias.",
+                "en": "Thank you very much."
+              },
+              {
+                "es": "¿Hay ascensor?",
+                "en": "Is there an elevator?"
+              }
+            ]
+          },
+          {
+            "partner": {
+              "es": "¿Tiene tarjeta de la biblioteca?",
+              "en": "Do you have a library card?"
+            },
+            "choices": [
+              {
+                "es": "Sí, aquí está.",
+                "en": "Yes, here it is."
+              },
+              {
+                "es": "No, no tengo.",
+                "en": "No, I don't have one."
+              },
+              {
+                "es": "Sí, mi tarjeta.",
+                "en": "Yes, my card."
+              }
+            ]
+          },
+          {
+            "partner": {
+              "es": "Puede quedárselo tres semanas.",
+              "en": "You can keep it three weeks."
+            },
+            "choices": [
+              {
+                "es": "¿Puedo renovarlo?",
+                "en": "Can I renew it?"
+              },
+              {
+                "es": "Muy bien.",
+                "en": "Very good."
+              },
+              {
+                "es": "¿Hasta cuándo?",
+                "en": "Until when?"
+              }
+            ]
+          },
+          {
+            "partner": {
+              "es": "Perfecto. ¡Que lo disfrute!",
+              "en": "Perfect. Enjoy it!"
+            },
+            "choices": null
+          }
+        ]
+      },
+      {
+        "id": "hotel",
+        "emoji": "🏨",
+        "title": "Hotel check-in",
+        "description": "Check in and ask about breakfast.",
+        "phrases": [
+          "Tengo una reserva",
+          "¿A qué hora es…?",
+          "La llave"
+        ],
+        "turns": [
+          {
+            "partner": {
+              "es": "Bienvenido. ¿Tiene una reserva?",
+              "en": "Welcome. Do you have a reservation?"
+            },
+            "choices": [
+              {
+                "es": "Sí, tengo una reserva.",
+                "en": "Yes, I have a reservation."
+              },
+              {
+                "es": "No, ¿tienen habitaciones?",
+                "en": "No, do you have rooms?"
+              },
+              {
+                "es": "Sí, a nombre de Carli.",
+                "en": "Yes, under the name Carli."
+              }
+            ]
+          },
+          {
+            "partner": {
+              "es": "¿Cuántas noches se quedan?",
+              "en": "How many nights are you staying?"
+            },
+            "choices": [
+              {
+                "es": "Tres noches.",
+                "en": "Three nights."
+              },
+              {
+                "es": "Una noche.",
+                "en": "One night."
+              },
+              {
+                "es": "Una semana.",
+                "en": "One week."
+              }
+            ]
+          },
+          {
+            "partner": {
+              "es": "Su habitación es la doscientos cinco.",
+              "en": "Your room is two hundred five."
+            },
+            "choices": [
               {
                 "es": "Gracias.",
                 "en": "Thank you."
+              },
+              {
+                "es": "¿Hay ascensor?",
+                "en": "Is there an elevator?"
+              },
+              {
+                "es": "¿Tiene vista?",
+                "en": "Does it have a view?"
               }
             ]
           },
           {
             "partner": {
-              "es": "¡Gracias! Que lo disfrutes.",
-              "en": "Thanks! Enjoy it."
+              "es": "Aquí tiene la llave.",
+              "en": "Here is the key."
+            },
+            "choices": [
+              {
+                "es": "Gracias.",
+                "en": "Thank you."
+              },
+              {
+                "es": "¿A qué hora es el desayuno?",
+                "en": "What time is breakfast?"
+              },
+              {
+                "es": "¿Hay wifi?",
+                "en": "Is there wifi?"
+              }
+            ]
+          },
+          {
+            "partner": {
+              "es": "El desayuno es de siete a diez.",
+              "en": "Breakfast is from seven to ten."
+            },
+            "choices": [
+              {
+                "es": "Perfecto.",
+                "en": "Perfect."
+              },
+              {
+                "es": "¿Dónde está?",
+                "en": "Where is it?"
+              },
+              {
+                "es": "Muy bien, gracias.",
+                "en": "Very good, thanks."
+              }
+            ]
+          },
+          {
+            "partner": {
+              "es": "Que tenga una buena estancia.",
+              "en": "Have a good stay."
             },
             "choices": null
           }
         ]
       },
       {
-        "id": "petstore",
-        "emoji": "🐶",
-        "title": "At the pet store",
-        "description": "Buy food for your dog.",
+        "id": "directions",
+        "emoji": "🧭",
+        "title": "Asking for directions",
+        "description": "Find a place in the city.",
         "phrases": [
-          "Tengo un perro",
-          "Comida para…",
-          "¿Cuál es mejor?"
-        ],
-        "turns": [
-          {
-            "partner": {
-              "es": "Hola. ¿Puedo ayudarle?",
-              "en": "Hello. Can I help you?"
-            },
-            "choices": [
-              {
-                "es": "Necesito comida para perro.",
-                "en": "I need dog food."
-              },
-              {
-                "es": "Tengo un perro pequeño.",
-                "en": "I have a small dog."
-              },
-              {
-                "es": "Busco un juguete.",
-                "en": "I am looking for a toy."
-              }
-            ]
-          },
-          {
-            "partner": {
-              "es": "¿Cuántos años tiene su perro?",
-              "en": "How old is your dog?"
-            },
-            "choices": [
-              {
-                "es": "Tiene dos años.",
-                "en": "He is two years old."
-              },
-              {
-                "es": "Es un cachorro.",
-                "en": "He is a puppy."
-              },
-              {
-                "es": "Es muy viejo.",
-                "en": "He is very old."
-              }
-            ]
-          },
-          {
-            "partner": {
-              "es": "Esta comida es muy buena.",
-              "en": "This food is very good."
-            },
-            "choices": [
-              {
-                "es": "¿Cuánto cuesta?",
-                "en": "How much is it?"
-              },
-              {
-                "es": "¿Hay una más barata?",
-                "en": "Is there a cheaper one?"
-              },
-              {
-                "es": "Me gusta, gracias.",
-                "en": "I like it, thanks."
-              }
-            ]
-          },
-          {
-            "partner": {
-              "es": "Cuesta veinte dólares.",
-              "en": "It costs twenty dollars."
-            },
-            "choices": [
-              {
-                "es": "Está bien.",
-                "en": "That is fine."
-              },
-              {
-                "es": "Es mucho.",
-                "en": "That is a lot."
-              },
-              {
-                "es": "¿Hay una bolsa grande?",
-                "en": "Is there a big bag?"
-              }
-            ]
-          },
-          {
-            "partner": {
-              "es": "¿Quiere también un juguete?",
-              "en": "Do you want a toy too?"
-            },
-            "choices": [
-              {
-                "es": "Sí, una pelota.",
-                "en": "Yes, a ball."
-              },
-              {
-                "es": "No, gracias.",
-                "en": "No, thanks."
-              },
-              {
-                "es": "¿Cuánto cuesta la pelota?",
-                "en": "How much is the ball?"
-              }
-            ]
-          },
-          {
-            "partner": {
-              "es": "¡Perfecto! Su perro va a estar feliz.",
-              "en": "Perfect! Your dog will be happy."
-            },
-            "choices": null
-          }
-        ]
-      },
-      {
-        "id": "dentist",
-        "emoji": "🦷",
-        "title": "At the dentist",
-        "description": "Say your tooth hurts and book a visit.",
-        "phrases": [
-          "Me duele un diente",
-          "Tengo una cita",
-          "¿Cuándo?"
-        ],
-        "turns": [
-          {
-            "partner": {
-              "es": "Buenos días. ¿Tiene una cita?",
-              "en": "Good morning. Do you have an appointment?"
-            },
-            "choices": [
-              {
-                "es": "Sí, a las diez.",
-                "en": "Yes, at ten."
-              },
-              {
-                "es": "No, no tengo cita.",
-                "en": "No, I do not have an appointment."
-              },
-              {
-                "es": "Me duele un diente.",
-                "en": "My tooth hurts."
-              }
-            ]
-          },
-          {
-            "partner": {
-              "es": "¿Cómo se llama usted?",
-              "en": "What is your name?"
-            },
-            "choices": [
-              {
-                "es": "Me llamo Matthew.",
-                "en": "My name is Matthew."
-              },
-              {
-                "es": "Mi nombre es Matthew.",
-                "en": "My name is Matthew."
-              },
-              {
-                "es": "Soy Matthew Carli.",
-                "en": "I am Matthew Carli."
-              }
-            ]
-          },
-          {
-            "partner": {
-              "es": "¿Qué diente le duele?",
-              "en": "Which tooth hurts?"
-            },
-            "choices": [
-              {
-                "es": "Este, aquí.",
-                "en": "This one, here."
-              },
-              {
-                "es": "Un diente de atrás.",
-                "en": "A back tooth."
-              },
-              {
-                "es": "No sé.",
-                "en": "I don't know."
-              }
-            ]
-          },
-          {
-            "partner": {
-              "es": "¿Desde cuándo le duele?",
-              "en": "Since when has it hurt?"
-            },
-            "choices": [
-              {
-                "es": "Desde ayer.",
-                "en": "Since yesterday."
-              },
-              {
-                "es": "Desde hace una semana.",
-                "en": "For a week."
-              },
-              {
-                "es": "Desde esta mañana.",
-                "en": "Since this morning."
-              }
-            ]
-          },
-          {
-            "partner": {
-              "es": "El doctor puede verle mañana.",
-              "en": "The doctor can see you tomorrow."
-            },
-            "choices": [
-              {
-                "es": "Sí, mañana está bien.",
-                "en": "Yes, tomorrow is fine."
-              },
-              {
-                "es": "¿A qué hora?",
-                "en": "At what time?"
-              },
-              {
-                "es": "¿Hoy no es posible?",
-                "en": "Is today not possible?"
-              }
-            ]
-          },
-          {
-            "partner": {
-              "es": "A las nueve de la mañana. ¡Hasta mañana!",
-              "en": "At nine in the morning. See you tomorrow!"
-            },
-            "choices": null
-          }
-        ]
-      },
-      {
-        "id": "gasstation",
-        "emoji": "⛽",
-        "title": "At the gas station",
-        "description": "Fill up the car and pay.",
-        "phrases": [
-          "Lleno, por favor",
           "¿Dónde está…?",
-          "Quiero pagar"
-        ],
-        "turns": [
-          {
-            "partner": {
-              "es": "Buenas tardes. ¿Qué necesita?",
-              "en": "Good afternoon. What do you need?"
-            },
-            "choices": [
-              {
-                "es": "Quiero gasolina.",
-                "en": "I want gas."
-              },
-              {
-                "es": "Lleno, por favor.",
-                "en": "Fill it up, please."
-              },
-              {
-                "es": "Veinte dólares de gasolina.",
-                "en": "Twenty dollars of gas."
-              }
-            ]
-          },
-          {
-            "partner": {
-              "es": "¿Cuál bomba usa?",
-              "en": "Which pump are you using?"
-            },
-            "choices": [
-              {
-                "es": "La número tres.",
-                "en": "Number three."
-              },
-              {
-                "es": "La número cinco.",
-                "en": "Number five."
-              },
-              {
-                "es": "No sé.",
-                "en": "I don't know."
-              }
-            ]
-          },
-          {
-            "partner": {
-              "es": "¿Quiere pagar con tarjeta o en efectivo?",
-              "en": "Do you want to pay by card or cash?"
-            },
-            "choices": [
-              {
-                "es": "Con tarjeta.",
-                "en": "By card."
-              },
-              {
-                "es": "En efectivo.",
-                "en": "Cash."
-              },
-              {
-                "es": "¿Aceptan tarjeta?",
-                "en": "Do you accept cards?"
-              }
-            ]
-          },
-          {
-            "partner": {
-              "es": "¿Necesita algo más? ¿Agua o café?",
-              "en": "Do you need anything else? Water or coffee?"
-            },
-            "choices": [
-              {
-                "es": "Una botella de agua.",
-                "en": "A bottle of water."
-              },
-              {
-                "es": "Un café, por favor.",
-                "en": "A coffee, please."
-              },
-              {
-                "es": "No, gracias.",
-                "en": "No, thanks."
-              }
-            ]
-          },
-          {
-            "partner": {
-              "es": "¿Algo más?",
-              "en": "Anything else?"
-            },
-            "choices": [
-              {
-                "es": "¿Dónde está el baño?",
-                "en": "Where is the bathroom?"
-              },
-              {
-                "es": "No, nada más.",
-                "en": "No, nothing else."
-              },
-              {
-                "es": "¿Cuánto es todo?",
-                "en": "How much is everything?"
-              }
-            ]
-          },
-          {
-            "partner": {
-              "es": "El baño está a la derecha. ¡Buen viaje!",
-              "en": "The bathroom is on the right. Have a good trip!"
-            },
-            "choices": null
-          }
-        ]
-      },
-      {
-        "id": "laundry",
-        "emoji": "🧺",
-        "title": "At the laundromat",
-        "description": "Wash and dry your clothes.",
-        "phrases": [
-          "Quiero lavar mi ropa",
-          "¿Cuánto cuesta?",
-          "Una lavadora"
+          "A la derecha",
+          "Está lejos"
         ],
         "turns": [
           {
@@ -1259,103 +1139,223 @@
             },
             "choices": [
               {
-                "es": "Sí, quiero lavar mi ropa.",
-                "en": "Yes, I want to wash my clothes."
+                "es": "Sí, estoy perdido.",
+                "en": "Yes, I'm lost."
               },
               {
-                "es": "¿Cómo funciona?",
-                "en": "How does it work?"
+                "es": "¿Dónde está el banco?",
+                "en": "Where is the bank?"
               },
               {
-                "es": "Necesito una lavadora.",
-                "en": "I need a washing machine."
+                "es": "¿Dónde está el parque?",
+                "en": "Where is the park?"
               }
             ]
           },
           {
             "partner": {
-              "es": "Use la máquina número cuatro.",
-              "en": "Use machine number four."
+              "es": "Siga derecho dos calles.",
+              "en": "Go straight two blocks."
             },
             "choices": [
               {
-                "es": "¿Número cuatro?",
-                "en": "Number four?"
+                "es": "¿Dos calles?",
+                "en": "Two blocks?"
               },
-              {
-                "es": "Muy bien, gracias.",
-                "en": "Very good, thanks."
-              },
-              {
-                "es": "¿Cuánto cuesta?",
-                "en": "How much does it cost?"
-              }
-            ]
-          },
-          {
-            "partner": {
-              "es": "Cuesta tres dólares.",
-              "en": "It costs three dollars."
-            },
-            "choices": [
-              {
-                "es": "¿Aceptan monedas?",
-                "en": "Do you accept coins?"
-              },
-              {
-                "es": "¿Hay una máquina de monedas?",
-                "en": "Is there a coin machine?"
-              },
-              {
-                "es": "Está bien.",
-                "en": "That is fine."
-              }
-            ]
-          },
-          {
-            "partner": {
-              "es": "La máquina de monedas está al fondo.",
-              "en": "The coin machine is at the back."
-            },
-            "choices": [
-              {
-                "es": "Gracias.",
-                "en": "Thank you."
-              },
-              {
-                "es": "¿A la izquierda?",
-                "en": "On the left?"
-              },
-              {
-                "es": "¿Vende jabón?",
-                "en": "Do you sell soap?"
-              }
-            ]
-          },
-          {
-            "partner": {
-              "es": "Sí, el jabón cuesta un dólar. Lavar tarda 30 minutos.",
-              "en": "Yes, soap costs a dollar. Washing takes 30 minutes."
-            },
-            "choices": [
               {
                 "es": "Está bien.",
                 "en": "Okay."
               },
               {
-                "es": "¿Y la secadora?",
-                "en": "And the dryer?"
-              },
-              {
-                "es": "Muy bien, espero.",
-                "en": "Very good, I will wait."
+                "es": "¿Está lejos?",
+                "en": "Is it far?"
               }
             ]
           },
           {
             "partner": {
-              "es": "La secadora está allí. ¡Hasta luego!",
-              "en": "The dryer is over there. See you later!"
+              "es": "No, está cerca. Cinco minutos a pie.",
+              "en": "No, it is close. Five minutes on foot."
+            },
+            "choices": [
+              {
+                "es": "Muy bien.",
+                "en": "Very good."
+              },
+              {
+                "es": "¿Puedo ir en autobús?",
+                "en": "Can I go by bus?"
+              },
+              {
+                "es": "Perfecto.",
+                "en": "Perfect."
+              }
+            ]
+          },
+          {
+            "partner": {
+              "es": "Luego gire a la derecha.",
+              "en": "Then turn right."
+            },
+            "choices": [
+              {
+                "es": "¿A la derecha?",
+                "en": "To the right?"
+              },
+              {
+                "es": "¿Y después?",
+                "en": "And then?"
+              },
+              {
+                "es": "Entiendo.",
+                "en": "I understand."
+              }
+            ]
+          },
+          {
+            "partner": {
+              "es": "Está al lado de la farmacia.",
+              "en": "It is next to the pharmacy."
+            },
+            "choices": [
+              {
+                "es": "Muchas gracias.",
+                "en": "Thank you very much."
+              },
+              {
+                "es": "¿Cómo se llama la calle?",
+                "en": "What is the street called?"
+              },
+              {
+                "es": "Ahora lo veo.",
+                "en": "Now I see it."
+              }
+            ]
+          },
+          {
+            "partner": {
+              "es": "De nada. ¡Buena suerte!",
+              "en": "You're welcome. Good luck!"
+            },
+            "choices": null
+          }
+        ]
+      },
+      {
+        "id": "salon",
+        "emoji": "💇",
+        "title": "At the hair salon",
+        "description": "Ask for a haircut.",
+        "phrases": [
+          "Un corte, por favor",
+          "Más corto",
+          "Está perfecto"
+        ],
+        "turns": [
+          {
+            "partner": {
+              "es": "Hola. ¿Tiene cita?",
+              "en": "Hello. Do you have an appointment?"
+            },
+            "choices": [
+              {
+                "es": "Sí, a las tres.",
+                "en": "Yes, at three."
+              },
+              {
+                "es": "No, no tengo cita.",
+                "en": "No, I don't have one."
+              },
+              {
+                "es": "Sí, a nombre de Matthew.",
+                "en": "Yes, under Matthew."
+              }
+            ]
+          },
+          {
+            "partner": {
+              "es": "Siéntese, por favor. ¿Qué desea?",
+              "en": "Sit down, please. What would you like?"
+            },
+            "choices": [
+              {
+                "es": "Un corte, por favor.",
+                "en": "A haircut, please."
+              },
+              {
+                "es": "Solo las puntas.",
+                "en": "Just the ends."
+              },
+              {
+                "es": "Un corte corto.",
+                "en": "A short cut."
+              }
+            ]
+          },
+          {
+            "partner": {
+              "es": "¿Cuánto quiere cortar?",
+              "en": "How much do you want cut?"
+            },
+            "choices": [
+              {
+                "es": "Un poco.",
+                "en": "A little."
+              },
+              {
+                "es": "Mucho.",
+                "en": "A lot."
+              },
+              {
+                "es": "Más corto arriba.",
+                "en": "Shorter on top."
+              }
+            ]
+          },
+          {
+            "partner": {
+              "es": "¿Le lavo el pelo?",
+              "en": "Shall I wash your hair?"
+            },
+            "choices": [
+              {
+                "es": "Sí, por favor.",
+                "en": "Yes, please."
+              },
+              {
+                "es": "No, gracias.",
+                "en": "No, thanks."
+              },
+              {
+                "es": "Sí, está bien.",
+                "en": "Yes, that's fine."
+              }
+            ]
+          },
+          {
+            "partner": {
+              "es": "Listo. ¿Cómo le queda?",
+              "en": "Done. How does it look?"
+            },
+            "choices": [
+              {
+                "es": "Está perfecto.",
+                "en": "It's perfect."
+              },
+              {
+                "es": "Un poco más corto.",
+                "en": "A little shorter."
+              },
+              {
+                "es": "Me gusta mucho.",
+                "en": "I like it a lot."
+              }
+            ]
+          },
+          {
+            "partner": {
+              "es": "Son quince dólares. ¡Gracias!",
+              "en": "It is fifteen dollars. Thank you!"
             },
             "choices": null
           }
